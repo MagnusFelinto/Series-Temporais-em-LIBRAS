@@ -1,0 +1,10 @@
+# Notebook 10b (vídeos da demonstração). Ambiente separado: o MediaPipe 0.10.14 exige numpy < 2.
+mediapipe==0.10.14
+numpy<2
+opencv-python
+imageio
+imageio-ffmpeg
+pillow
+pandas
+matplotlib
+ipykernel
